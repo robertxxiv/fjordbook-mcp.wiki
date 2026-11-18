@@ -1,1 +1,1 @@
-Welcome to the fjordbook-mcp wiki!
+# Fjordbook MCP
